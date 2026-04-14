@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event3D Designer - Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex flex-col min-h-screen">
+    <nav class="bg-indigo-600 p-4 text-white flex justify-between items-center">
+        <h1 class="text-xl font-bold">Event3D Designer</h1>
+        <div>
+            <a href="/profile" class="mr-4 hover:underline">Profile</a>
+            <button id="logout-btn" class="bg-indigo-800 px-3 py-1 rounded hover:bg-indigo-900">Logout</button>
+        </div>
+    </nav>
+    <main class="flex-grow p-8">
+        <h2 class="text-2xl font-bold mb-6 text-gray-800">Select Event Type</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <a href="/designer?type=wedding" class="bg-white p-6 rounded shadow-md hover:shadow-lg transition duration-200 text-center block">
+                <h3 class="text-lg font-semibold text-indigo-600">Wedding</h3>
+                <p class="text-sm text-gray-600 mt-2">Design a beautiful wedding layout.</p>
+            </a>
+            <a href="/designer?type=birthday" class="bg-white p-6 rounded shadow-md hover:shadow-lg transition duration-200 text-center block">
+                <h3 class="text-lg font-semibold text-pink-600">Birthday</h3>
+                <p class="text-sm text-gray-600 mt-2">Plan an exciting birthday party.</p>
+            </a>
+            <a href="/designer?type=corporate" class="bg-white p-6 rounded shadow-md hover:shadow-lg transition duration-200 text-center block">
+                <h3 class="text-lg font-semibold text-blue-600">Corporate</h3>
+                <p class="text-sm text-gray-600 mt-2">Layout for corporate events.</p>
+            </a>
+        </div>
+    </main>
+    <script src="/js/auth.js"></script>
+</body>
+</html>

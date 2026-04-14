@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event3D Designer - Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex flex-col min-h-screen">
+    <nav class="bg-indigo-600 p-4 text-white flex justify-between items-center">
+        <h1 class="text-xl font-bold"><a href="/home">Event3D Designer</a></h1>
+        <div>
+            <a href="/home" class="mr-4 hover:underline">Dashboard</a>
+            <button id="logout-btn" class="bg-indigo-800 px-3 py-1 rounded hover:bg-indigo-900">Logout</button>
+        </div>
+    </nav>
+    <main class="flex-grow p-8 flex items-center justify-center">
+        <div class="bg-white p-8 rounded shadow-md w-full max-w-md text-center">
+            <h2 class="text-2xl font-bold mb-4 text-gray-800">User Profile</h2>
+            <div class="mb-4">
+                <span class="font-semibold text-gray-700">Username: </span>
+                <span id="profile-username" class="text-gray-600">Loading...</span>
+            </div>
+            <p class="text-sm text-gray-500">More features coming soon...</p>
+        </div>
+    </main>
+    <script src="/js/auth.js"></script>
+</body>
+</html>

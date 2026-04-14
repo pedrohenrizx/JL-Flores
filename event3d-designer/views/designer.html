@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event3D Designer - 3D View</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { margin: 0; overflow: hidden; }
+        #canvas-container { width: 100vw; height: 100vh; display: block; }
+        #ui-panel {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            z-index: 10;
+        }
+    </style>
+</head>
+<body>
+    <div id="ui-panel">
+        <h3 class="font-bold mb-2">Controls</h3>
+        <button id="add-table-btn" class="bg-indigo-500 text-white px-3 py-1 rounded w-full mb-2 hover:bg-indigo-600">Add Table</button>
+        <button id="add-chair-btn" class="bg-indigo-500 text-white px-3 py-1 rounded w-full mb-2 hover:bg-indigo-600">Add Chair</button>
+        <a href="/home" class="block text-center mt-4 text-sm text-indigo-600 hover:underline">Back to Dashboard</a>
+    </div>
+    <div id="canvas-container"></div>
+
+    <!-- Three.js from our static serving -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "/three/three.module.js",
+                "three/addons/": "/three/addons/"
+            }
+        }
+    </script>
+    <script type="module" src="/js/designer.js"></script>
+</body>
+</html>
